@@ -1,0 +1,11 @@
+run = "npm run dev"
+modules = ["nodejs-20"]
+
+[env]
+PORT = "3000"
+
+[nix]
+channel = "unstable"
+
+[packaging]
+manager = "npm"
